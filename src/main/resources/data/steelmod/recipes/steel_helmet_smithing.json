@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "steelmod:steelingot"
+  },
+  "base": {
+    "item": "minecraft:iron_helmet"
+  },
+  "result": {
+    "item": "steelmod:steelhelmet"
+  },
+  "template": {
+    "item": "steelmod:steelupgrade"
+  }
+}

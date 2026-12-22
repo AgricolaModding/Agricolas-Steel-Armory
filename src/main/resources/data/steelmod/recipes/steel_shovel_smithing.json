@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "steelmod:steelingot"
+  },
+  "base": {
+    "item": "minecraft:iron_shovel"
+  },
+  "result": {
+    "item": "steelmod:steelshovel"
+  },
+  "template": {
+    "item": "steelmod:steelupgrade"
+  }
+}

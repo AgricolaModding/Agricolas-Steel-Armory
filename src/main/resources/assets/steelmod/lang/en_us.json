@@ -1,0 +1,19 @@
+{
+  "itemgroup.steel": "Agricola's Steel Armory",
+  "item.steelmod.steelingot": "Steel Ingot",
+  "block.steelmod.steelblock": "Block of Steel",
+  "item.steelmod.steelpickaxe": "Steel Pickaxe",
+  "item.steelmod.steelaxe": "Steel Axe",
+  "item.steelmod.steelshovel": "Steel Shovel",
+  "item.steelmod.steelhoe": "Steel Hoe",
+  "item.steelmod.steelsword": "Steel Sword",
+  "item.steelmod.steelhelmet": "Steel Helmet",
+  "item.steelmod.steelchestplate": "Steel Chestplate",
+  "item.steelmod.steelleggings": "Steel Leggings",
+  "item.steelmod.steelboots": "Steel Boots",
+  "item.steelmod.steelupgrade.applies_to": "Iron Equipment",
+  "item.steelmod.steelupgrade.ingredients": "Steel Ingot",
+  "item.steelmod.steelupgrade.title": "Steel Upgrade",
+  "item.steelmod.steelupgrade.base_slot": "Add iron armor, weapon, or tool",
+  "item.steelmod.steelupgrade.additions_slot": "Add Steel Ingot"
+}
