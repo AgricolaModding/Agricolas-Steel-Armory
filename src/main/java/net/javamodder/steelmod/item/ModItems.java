@@ -8,6 +8,7 @@ import net.minecraft.item.*;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.text.Text;
+import net.minecraft.util.Formatting;
 import net.minecraft.util.Identifier;
 
 import java.util.List;
@@ -17,11 +18,11 @@ public class ModItems {
 
     public static final Item STEELUPGRADE = registerItem("steelupgrade",
             new SmithingTemplateItem(
-                    Text.translatable("item.steelmod.steelupgrade.applies_to"),
-                    Text.translatable("item.steelmod.steelupgrade.ingredients"),
-                    Text.translatable("item.steelmod.steelupgrade.title"),
-                    Text.translatable("item.steelmod.steelupgrade.base_slot"),
-                    Text.translatable("item.steelmod.steelupgrade.additions_slot"),
+                    Text.translatable("item.steelmod.steelupgrade.applies_to").formatted(Formatting.GRAY),
+                    Text.translatable("item.steelmod.steelupgrade.ingredients").formatted(Formatting.GRAY),
+                    Text.translatable("item.steelmod.steelupgrade.title").formatted(Formatting.GRAY),
+                    Text.translatable("item.steelmod.steelupgrade.base_slot").formatted(Formatting.BLUE),
+                    Text.translatable("item.steelmod.steelupgrade.additions_slot").formatted(Formatting.BLUE),
                     List.of(
                             new Identifier("item/empty_armor_slot_helmet"),
                             new Identifier("item/empty_armor_slot_chestplate"),
